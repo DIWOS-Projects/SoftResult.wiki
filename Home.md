@@ -4,8 +4,6 @@
 
 # 🎯 **SoftResult**
 
-![logo.png](logo.png)
-
 ## 📋 **Library Information**
 
 - **Type:**          API Library  
@@ -155,11 +153,6 @@ The controller can directly return the result from the `Query` since `IResult` i
 - 🚀 **Easy Integration:** Works seamlessly with Mediator, controllers, and services.  
 - 🔄 **Flexible:** Easily adapts to project-specific requirements.  
 - 📜 **Standards Compliant:** Supports RFC 9457 for error descriptions.  
-
----
-
-## 🌐 **NuGet Package**
-![nuggetScreenShot.png](nuggetScreenShot.png)
 
 ---
 
